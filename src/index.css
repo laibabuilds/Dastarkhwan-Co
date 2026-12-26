@@ -1,0 +1,354 @@
+@import "tailwindcss";
+
+/* Brand palette */
+
+@theme {
+  --color-espresso: #1a1412;
+  --color-espresso-deep: #140f0d;
+  --color-walnut: #261d19;
+  --color-walnut-soft: #2e241f;
+  --color-cream: #f4ede4;
+  --color-sand: #d6c5b3;
+  --color-taupe: #a49282;
+  --color-copper: #c87d4b;
+  --color-copper-light: #d98f5c;
+  --color-saffron: #e0a458;
+  --color-emerald-heritage: #1d4d3e;
+  --color-emerald-mist: #d7efe5;
+
+  /* Semantic aliases for legacy/secondary pages */
+  --color-obsidian: #1a1412;
+  --color-charcoal: #261d19;
+  --color-surface: #2e241f;
+  --color-soft-black: #140f0d;
+  --color-gold: #c87d4b;
+  --color-gold-light: #e0a458;
+  --color-gold-dark: #9e5d34;
+  --color-ivory: #f4ede4;
+  --color-champagne: #d6c5b3;
+  --color-stone: #a49282;
+  --color-terracotta: #a94f39;
+  --color-beige: #d6c5b3;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --surface-canvas: #1a1412;
+  --surface-deep: #140f0d;
+  --surface-elevated: #261d19;
+  --surface-panel: #2e241f;
+  --ink-primary: #f4ede4;
+  --ink-secondary: #d6c5b3;
+  --ink-muted: #a49282;
+  --accent-copper: #c87d4b;
+  --accent-saffron: #e0a458;
+  --accent-emerald: #1d4d3e;
+  --hairline-warm: rgba(200, 125, 75, 0.2);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--surface-canvas);
+  color: var(--ink-primary);
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-serif);
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft editorial warmth behind hero / showcase bands */
+.bg-heritage-warmth {
+  background-image: radial-gradient(
+    ellipse 62% 52% at 50% 0%,
+    rgba(200, 125, 75, 0.14),
+    rgba(26, 20, 18, 0) 72%
+  );
+}
+
+.bg-emerald-warmth {
+  background-image: radial-gradient(
+    ellipse 55% 48% at 85% 20%,
+    rgba(29, 77, 62, 0.22),
+    rgba(26, 20, 18, 0) 70%
+  );
+}
+
+/* 3D perspective utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+:focus-visible {
+  outline: 2px solid #e0a458;
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #140f0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3d2f28;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c87d4b;
+}
+
+/* GPU-Composited Hero 3D Card Entrance, Live Float & Sheen */
+@keyframes hero-card-enter {
+  0% {
+    opacity: 0;
+    transform: perspective(1200px) translate3d(0, 34px, -40px) rotateY(-16deg) rotateX(8deg) scale(0.92);
+  }
+  65% {
+    opacity: 1;
+    transform: perspective(1200px) translate3d(0, -6px, 12px) rotateY(4deg) rotateX(-2deg) scale(1.02);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1200px) translate3d(0, 0, 0) rotateY(0deg) rotateX(0deg) scale(1);
+  }
+}
+
+@keyframes hero-card-float {
+  0% {
+    transform: perspective(1200px) translate3d(0, 0, 0) rotateY(-4.5deg) rotateX(2.5deg);
+  }
+  25% {
+    transform: perspective(1200px) translate3d(0, -10px, 8px) rotateY(1.5deg) rotateX(-1.5deg);
+  }
+  50% {
+    transform: perspective(1200px) translate3d(0, -3px, 4px) rotateY(5deg) rotateX(2deg);
+  }
+  75% {
+    transform: perspective(1200px) translate3d(0, -11px, 10px) rotateY(-1deg) rotateX(-2.5deg);
+  }
+  100% {
+    transform: perspective(1200px) translate3d(0, 0, 0) rotateY(-4.5deg) rotateX(2.5deg);
+  }
+}
+
+@keyframes hero-sheen-sweep {
+  0% {
+    transform: translate3d(-140%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.48;
+  }
+  42% {
+    transform: translate3d(300%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(300%, 0, 0) skewX(-20deg);
+    opacity: 0;
+  }
+}
+
+.hero-card-enter {
+  animation: hero-card-enter 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  will-change: transform, opacity;
+}
+
+.hero-card-float {
+  animation: hero-card-float 6.2s ease-in-out 900ms infinite;
+  will-change: transform;
+  transform-style: preserve-3d;
+}
+
+.hero-card-sheen {
+  animation: hero-sheen-sweep 4.2s ease-in-out 600ms infinite;
+  will-change: transform, opacity;
+}
+
+/* 14-Second 5-Scene Kitchen-to-Table Showcase Motion */
+@keyframes showcase-zoom-fast {
+  0% {
+    transform: scale(1.03) translate3d(-1%, 0, 0);
+  }
+  100% {
+    transform: scale(1.13) translate3d(1%, -1%, 0);
+  }
+}
+
+@keyframes showcase-wheel-spin {
+  from {
+    transform: rotate(0deg) scale(1.06);
+  }
+  to {
+    transform: rotate(360deg) scale(1.06);
+  }
+}
+
+@keyframes showcase-amber-glow {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 0.62;
+  }
+}
+
+.showcase-zoom-active {
+  animation: showcase-zoom-fast 3.6s ease-out forwards;
+  will-change: transform;
+}
+
+.showcase-wheel-spin {
+  animation: showcase-wheel-spin 42s linear infinite;
+  will-change: transform;
+}
+
+.showcase-amber-glow {
+  animation: showcase-amber-glow 3.8s ease-in-out infinite;
+  will-change: opacity;
+}
+
+/* Full Restaurant Menu Sheet — Dynamic Ambient Lighting Sweep */
+@keyframes menu-light-drift-a {
+  0%,
+  100% {
+    transform: translate3d(-18%, -12%, 0) scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(22%, 18%, 0) scale(1.15);
+    opacity: 0.85;
+  }
+}
+
+@keyframes menu-light-drift-b {
+  0%,
+  100% {
+    transform: translate3d(20%, 24%, 0) scale(1.05);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(-20%, -10%, 0) scale(1.2);
+    opacity: 0.78;
+  }
+}
+
+@keyframes menu-folio-sheen {
+  0% {
+    transform: translate3d(-120%, -120%, 0) rotate(24deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.28;
+  }
+  55% {
+    transform: translate3d(140%, 140%, 0) rotate(24deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(140%, 140%, 0) rotate(24deg);
+    opacity: 0;
+  }
+}
+
+@keyframes menu-border-glow {
+  0%,
+  100% {
+    border-color: rgba(224, 164, 88, 0.22);
+    box-shadow: 0 32px 90px -28px rgba(0, 0, 0, 0.92), 0 0 40px -18px rgba(200, 125, 75, 0.22);
+  }
+  50% {
+    border-color: rgba(224, 164, 88, 0.52);
+    box-shadow: 0 32px 90px -28px rgba(0, 0, 0, 0.92), 0 0 65px -16px rgba(224, 164, 88, 0.42);
+  }
+}
+
+.menu-light-orb-a {
+  animation: menu-light-drift-a 12s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.menu-light-orb-b {
+  animation: menu-light-drift-b 15s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.menu-folio-sheen {
+  animation: menu-folio-sheen 7.5s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.menu-border-glow {
+  animation: menu-border-glow 5.5s ease-in-out infinite;
+}
+
+/* Hide scrollbars cleanly on horizontal category tab strip */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body,
+  .print-sheet {
+    background: #ffffff !important;
+    color: #140f0d !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hero-card-enter {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
