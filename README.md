@@ -11,24 +11,24 @@ Dastarkhwan is a simple and clean restaurant website where visitors can explore 
 The goal of this project is to create a beautiful and easy-to-use website for a restaurant, where users can easily see the menu, learn about the restaurant, and find their favorite food.
 
 This website is made with a focus on:
-- Clean design
-- Easy navigation
-- Beautiful food presentation
-- A good experience on mobile and desktop
+. Clean design
+. Easy navigation
+. Beautiful food presentation
+. A good experience on mobile and desktop
 
 ## 🍛 Our Menu Categories
 
 ### 1. Desi Food
 Traditional flavors made with desi spices and love.
 
-- Chicken Biryani
-- Chicken Karahi
-- Daal Fry
-- Haleem
-- Nihari
-- Seekh Kebab
-- Chicken Tikka
-- Naan and Roti
+. Chicken Biryani
+. Chicken Karahi
+. Daal Fry
+. Haleem
+. Nihari
+. Seekh Kebab
+. Chicken Tikka
+. Naan and Roti
 
 ### 2. Fast Food
 Quick, tasty, and loved by everyone.
@@ -87,12 +87,12 @@ git clone https://github.com/your-username/Dastarkhwan.git
 
 This project was made to practice and improve front-end development skills, including:
 
-- Building a website with React and TypeScript
-- Creating reusable components
-- Designing a restaurant menu layout
-- Making a responsive design
-- Working with images, colors, and typography
-- Building a real-world style project for a portfolio
+. Building a website with React and TypeScript
+. Creating reusable components
+. Designing a restaurant menu layout
+. Making a responsive design
+. Working with images, colors, and typography
+. Building a real-world style project for a portfolio
 
 ## 🔮 Future Improvements
 
@@ -105,7 +105,7 @@ This project was made to practice and improve front-end development skills, incl
 
 ## 👩‍💻 Author
 
-**Laiba**
+**Laiba Shahzadi**
 
 Made with ❤️ and a love for desi food.
 
