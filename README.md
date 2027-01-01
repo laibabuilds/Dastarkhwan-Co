@@ -83,3 +83,32 @@ Fresh and refreshing drinks for every meal.
 
 ```bash
 git clone https://github.com/your-username/Dastarkhwan.git
+## 🎯 Purpose Of This Project
+
+This project was made to practice and improve front-end development skills, including:
+
+- Building a website with React and TypeScript
+- Creating reusable components
+- Designing a restaurant menu layout
+- Making a responsive design
+- Working with images, colors, and typography
+- Building a real-world style project for a portfolio
+
+## 🔮 Future Improvements
+
+. Online ordering system
+. Table booking system
+. Search food items
+. Add to cart feature
+. Customer reviews section
+. Dark mode
+
+## 👩‍💻 Author
+
+**Laiba**
+
+Made with ❤️ and a love for desi food.
+
+## ⭐ Support
+
+If you like this project, please give it a star on GitHub. It really helps and motivates me to build more projects.
