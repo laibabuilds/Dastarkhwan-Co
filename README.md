@@ -1,44 +1,85 @@
-# Dastarkhwan Lahore
+# 🍽️ Dastarkhwan
 
-A restaurant website for **Dastarkhwan & Co. — Lahore**, showcasing authentic Desi handi, charcoal BBQ, saffron biryani, smash burgers, desserts, and craft drinks across four Lahore branches.
+Welcome to **Dastarkhwan**, a restaurant website made for food lovers.
 
-## Features
+Dastarkhwan brings together the rich taste of traditional desi food, the fun of fast food, and refreshing drinks, all in one place.
 
-- **Home & Showcase:** Editorial hero section with a 3D tilt featured card, ambient audio toggle, and a 5-scene kitchen showcase reel.
-- **Interactive Floor Plan & Reservations:** Explore dining zones with lighting moods (Day, Sunset, Candlelight) and book a table locally.
-- **Menu & Dish Details:** Search, filter by dietary tags, browse collapsible categories, view a printable full menu sheet, and customize portions, spice levels, and add-ons.
-- **Online Ordering & Tracking:** Shopping bag drawer, checkout flow with promo codes (`LAHORE10`, `DAAWAT500`), and an interactive order status tracker saved in `localStorage`.
-- **More Pages:** Ambience & dining spaces, Kitchen Lab, Lahore locations, Our Story, Catering estimator, Visual Gallery, Deals & Loyalty, Contact/FAQs, and a Learning Guide.
+## 📖 About The Project
 
-*Note: Ordering, checkout, reservations, tracking, and loyalty points run locally in the browser using sample data and `localStorage`.*
+Dastarkhwan is a simple and clean restaurant website where visitors can explore different types of food and drinks.
 
-## Tech Stack
+The goal of this project is to create a beautiful and easy-to-use website for a restaurant, where users can easily see the menu, learn about the restaurant, and find their favorite food.
 
-- React 19 & TypeScript
-- Vite 8
-- Tailwind CSS 4
-- React Router 7
-- Framer Motion & Lucide Icons
+This website is made with a focus on:
+- Clean design
+- Easy navigation
+- Beautiful food presentation
+- A good experience on mobile and desktop
 
-## Getting Started
+## 🍛 Our Menu Categories
+
+### 1. Desi Food
+Traditional flavors made with desi spices and love.
+
+- Chicken Biryani
+- Chicken Karahi
+- Daal Fry
+- Haleem
+- Nihari
+- Seekh Kebab
+- Chicken Tikka
+- Naan and Roti
+
+### 2. Fast Food
+Quick, tasty, and loved by everyone.
+
+. Zinger Burger
+. Chicken Burger
+. Pizza
+. Loaded Fries
+. Chicken Shawarma
+. Chicken Wings
+. Sandwiches
+
+### 3. Drinks
+Fresh and refreshing drinks for every meal.
+
+. Mint Margarita
+. Cold Drink
+. Fresh Lime
+. Sweet Lassi
+. Salted Lassi
+  
+## ✨ Features
+
+. Beautiful home page
+. Easy to explore menu categories
+. Separate sections for Desi Food, Fast Food, and Drinks
+. Menu items with names and prices
+. Clean and attractive design
+. Fully responsive design for mobile, tablet, and desktop
+. Simple and fast navigation
+. Reusable React components
+. Type-safe code with TypeScript
+
+## 🖥️ Pages
+
+ **Home** - Introduction of Dastarkhwan with featured food
+ **Menu** - Complete menu with desi food, fast food, and drinks
+ **About** - Story and information about our restaurant
+ **Contact** - Address, phone number, and opening hours
+
+## 🛠️ Built With
+
+. React
+. TypeScript
+. HTML
+. CSS
+. JavaScript
+
+## 🚀 How To Run This Project
+
+1. Clone this repository
 
 ```bash
-npm install
-npm run dev
-```
-
-The development server runs at `http://localhost:3000`.
-
-### Optional Environment Variables
-
-Both media variables are optional—the site works normally without them using built-in fallbacks. Copy `.env.example` to `.env` if you want to provide your own links:
-
-- `VITE_AMBIENT_AUDIO_URL` — MP3/audio URL for the homepage sound toggle (uses a built-in ambient score if omitted).
-- `VITE_SHOWCASE_VIDEO_URL` — MP4/WebM URL for the kitchen showcase section (uses the animated image reel if omitted).
-
-## Scripts
-
-- `npm run dev` — Start the local dev server
-- `npm run build` — Build for production
-- `npm run preview` — Preview the production build
-- `npm run lint` — Run TypeScript type checking
+git clone https://github.com/your-username/Dastarkhwan.git
